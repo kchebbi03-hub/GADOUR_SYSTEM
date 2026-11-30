@@ -1,0 +1,8 @@
+streamlit>=1.37
+pandas>=2.0
+pypdf>=4.0
+fastapi>=0.110
+uvicorn>=0.29
+pydantic>=2.0
+# Optionnel : repli d'aperçu PDF si pypdf échoue
+# PyMuPDF>=1.24

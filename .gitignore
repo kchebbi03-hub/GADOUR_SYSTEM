@@ -1,0 +1,25 @@
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+.env
+
+# Base de données locale (contient des comptes) — générée au premier lancement
+gadour.db
+gadour.db-wal
+gadour.db-shm
+
+# Identifiants et notes locales
+worker login .txt
+*.secret
+.streamlit/secrets.toml
+
+# Manuels PDF fournis localement (non versionnés)
+manuals/*.pdf
+
+# Outils / éditeurs
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
